@@ -375,8 +375,8 @@
         var nome = $('c-nome').value.trim();
         var assunto = $('c-assunto').value;
         var msg = campo.value.trim();
-        var corpo = msg + (nome ? '\n\n— ' + nome : '') + '\n\n(Mensagem preparada no site do CME Montanha.)';
-        return { titulo: '[Site CME] ' + assunto, corpo: corpo, msg: msg };
+        var corpo = msg + (nome ? '\n\n— ' + nome : '') + '\n\n(Mensagem preparada em acervo independente sobre o CME Montanha.)';
+        return { titulo: '[Acervo independente] ' + assunto, corpo: corpo, msg: msg };
       }
       function validar() {
         if (campo.value.trim()) { limparErro(); return true; }

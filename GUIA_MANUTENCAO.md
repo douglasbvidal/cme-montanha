@@ -1,5 +1,7 @@
 # Guia de manutenção do site do CME Montanha
 
+> **Guia histórico em revisão:** os comandos técnicos continuam úteis; referências a operação ou aprovação pela secretaria não comprovam vínculo institucional. Avalie fonte, privacidade e autorização aplicável antes de publicar.
+
 Passo a passo para a secretaria do Conselho manter o site. Não é preciso saber programar: basta editar arquivos de texto (`.json`) e rodar cinco comandos.
 
 > Regra de ouro: **só publique o que foi aprovado para publicação** (ver `GOVERNANCA.md`). Na dúvida, não publique e registre a pendência.

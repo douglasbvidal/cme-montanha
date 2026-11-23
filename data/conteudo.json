@@ -38,7 +38,7 @@
     "artigo": "art. 4º, § 1º"
    },
    {
-    "texto": "A composição em exercício foi nomeada pelo Decreto nº 4.908, de 27/05/2025, que indica também Presidente e Vice-Presidente. O decreto nomeia 1 titular e 1 suplente do Conselho Tutelar, enquanto a Lei prevê 2 representantes desse segmento; o CME solicitou a regularização da composição à SEMECT pelo Ofício nº 04/2026.",
+      "texto": "A composição registrada no Decreto nº 4.908, de 27/05/2025, indica Presidente e Vice-Presidente. Confirme a situação atual junto ao Conselho. O decreto nomeia 1 titular e 1 suplente do Conselho Tutelar, enquanto a Lei prevê 2 representantes desse segmento; o CME solicitou a regularização da composição à SEMECT pelo Ofício nº 04/2026.",
     "fonte": "Decreto nº 4.908/2025",
     "artigo": "art. 1º"
    }
@@ -155,7 +155,7 @@
   },
   {
    "pergunta": "Por que algumas atas ou ofícios não estão no site?",
-   "resposta": "Publicam-se cópias de documentos do acervo do Conselho (leis e decretos entram só como link para o órgão de origem). A ficha de cada documento indica quando a cópia não tem assinatura ou quando o envio não está comprovado. Documentos com dados pessoais ou de crianças e adolescentes não são publicados, e dados pessoais de terceiros são cobertos com tarja.",
+      "resposta": "O acervo reúne cópias e referências relacionadas ao Conselho. As fichas indicam fonte e estado quando conhecidos. Dados pessoais exigem análise específica; confirme os documentos nas fontes oficiais.",
    "fonte": "Critério de triagem deste site"
   }
  ],
@@ -299,7 +299,7 @@
     "artigo": "art. 21 e par. único"
    },
    {
-    "texto": "Este site publica cópias de documentos do acervo do Conselho; a ficha de cada documento indica quando falta assinatura ou comprovação de envio. Não publica dados pessoais (CPF, telefone, e-mail pessoal, endereço), documentos sobre crianças e adolescentes nem assuntos de sessões reservadas; dados pessoais de terceiros em documentos publicados são cobertos com tarja.",
+      "texto": "Este acervo independente reúne cópias e referências de documentos relacionados ao Conselho. Pode conter dados pessoais, inclusive nomes de conselheiros; cada divulgação e eventual proteção devem ser avaliadas individualmente.",
     "fonte": "Critério de triagem (data/manifesto.csv)",
     "artigo": null
    }

@@ -1,5 +1,7 @@
 # Governança do site do CME Montanha
 
+> **Documento histórico em revisão:** o site está sendo reposicionado como iniciativa particular independente. Os papéis institucionais abaixo são propostas anteriores e não comprovam atribuições ou autorização do Conselho.
+
 Regras para manter o site confiável ao longo do tempo, independentemente de quem o administra.
 
 ## 1. Natureza do site

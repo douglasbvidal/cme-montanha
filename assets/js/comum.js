@@ -36,7 +36,7 @@
   /* Estados documentais (campos opcionais de documentos.json). tom: classe visual do selo; o texto sempre diz o estado. */
   CME.ESTADOS = [
     { campo: 'estado_documental', rotulo: 'Documento', valores: {
-      original_assinado: ['Original assinado', 'ok'], original_sem_assinatura: ['Cópia sem assinatura', 'warn'],
+      original_assinado: ['Cópia de documento assinado, conforme catálogo', 'ok'], original_sem_assinatura: ['Cópia sem assinatura', 'warn'],
       copia_com_tarja: ['Cópia com tarja de dados pessoais', 'info'], reproducao_digital: ['Reprodução digital', 'neutral'],
       referencia_externa: ['Referência externa (link oficial)', 'neutral'] } },
     { campo: 'estado_deliberativo', rotulo: 'Deliberação', valores: {
@@ -49,7 +49,7 @@
       nao_localizada: ['Não localizada', 'warn'] } },
     { campo: 'estado_publicacao', rotulo: 'Publicação', valores: {
       publicado_dom: ['Publicado no DOM/ES', 'ok'], publicado_portal_transparencia: ['Publicado no Portal da Transparência', 'ok'],
-      publicado_neste_portal: ['Divulgado somente neste portal', 'info'], nao_publicado_oficialmente: ['Não publicado oficialmente', 'warn'] } },
+      publicado_neste_portal: ['Disponibilizado neste site', 'info'], nao_publicado_oficialmente: ['Não publicado oficialmente', 'warn'] } },
     { campo: 'estado_vigencia', rotulo: 'Vigência', valores: {
       vigente: ['Vigente', 'ok'], prazo_encerrado: ['Prazo encerrado', 'neutral'], revogado: ['Revogado', 'danger'],
       a_confirmar: ['A confirmar', 'warn'], nao_aplicavel: ['Não se aplica', 'neutral'] } }

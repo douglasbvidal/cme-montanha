@@ -1,5 +1,7 @@
 # Site público do CME Montanha
 
+> **Candidata em revisão:** iniciativa particular independente mantida por Douglas Bitencourt Vidal, sem representação institucional presumida. Referências abaixo à secretaria descrevem o fluxo histórico e precisam de revisão. Este acervo não substitui publicação oficial, protocolo ou original.
+
 Portal estático de consulta aos atos, reuniões e documentos públicos do Conselho Municipal de Educação de Montanha (ES), hospedado no GitHub Pages.
 
 - HTML5 + CSS + JavaScript puro, sem framework, sem build, sem CDN, sem fontes externas, sem cookies próprios e sem rastreadores.

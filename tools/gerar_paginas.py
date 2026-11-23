@@ -57,8 +57,8 @@ RODAPE_GRUPOS = [
     ('Este site', [('privacidade', 'Privacidade (LGPD)'), ('acessibilidade', 'Acessibilidade'), ('busca', 'Busca')]),
 ]
 
-RODAPE_FRASE = ('Conselho Municipal de Educação de Montanha — ES. Atos oficiais publicados para consulta; '
-                'o documento assinado prevalece.')
+RODAPE_FRASE = ('Acervo independente mantido por Douglas Bitencourt Vidal; não representa o CME ou a Prefeitura. '
+                'Não substitui publicação oficial, protocolo ou documento original. Consulte as fontes oficiais.')
 
 
 def e(s):
@@ -77,10 +77,10 @@ def cabecalho(r, atual):
         cur = ' aria-current="page"' if slug == atual else ''
         itens.append(f'<li><a href="{href(r, slug)}"{cur}>{e(rot)}</a></li>')
     return f'''<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-<div class="topline"><div class="wrap"><span>Conselho Municipal de Educação de Montanha — Espírito Santo</span><span>Portal de consulta pública</span></div></div>
+<div class="topline"><div class="wrap"><span>Acervo sobre o CME Montanha — ES</span><span>Iniciativa independente de consulta</span></div></div>
 <header class="site-header">
   <div class="wrap nav-wrap">
-    <a class="brand" href="{href(r, '')}">{LOGO}<span><strong>CME Montanha</strong><small>Conselho Municipal de Educação</small></span></a>
+    <a class="brand" href="{href(r, '')}">{LOGO}<span><strong>Acervo CME Montanha</strong><small>Consulta independente</small></span></a>
     <div class="header-tools">
       <a class="search-button" href="{r}busca/index.html" data-open-search aria-label="Buscar no site (atalho: tecla barra)">{ICONES['busca']}<span class="label">Buscar</span><kbd aria-hidden="true">/</kbd></a>
       <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Alternar tema claro ou escuro">{ICONES['lua']}{ICONES['sol']}</button>
@@ -102,8 +102,8 @@ def rodape(r):
   <div class="wrap">
     <div class="footer-top">
       <div>
-        <a class="brand" href="{href(r, '')}">{LOGO}<span><strong>CME Montanha</strong><small>Conselho Municipal de Educação</small></span></a>
-        <p class="tiny">Portal de consulta aos atos, reuniões e documentos públicos do Conselho. Sem cookies e sem rastreadores.</p>
+        <a class="brand" href="{href(r, '')}">{LOGO}<span><strong>Acervo CME Montanha</strong><small>Consulta independente</small></span></a>
+        <p class="tiny">Iniciativa particular de consulta sobre o Conselho; não representa o CME nem a Prefeitura.</p>
       </div>
       <div class="footer-links">{''.join(grupos)}</div>
     </div>
@@ -232,14 +232,14 @@ def pagina(slug, pid, titulo, descricao, migalha, corpo, scripts=()):
 
 # ---------------------------------------------------------------- Início
 r0 = ''
-pagina('', 'inicio', 'CME Montanha — Conselho Municipal de Educação de Montanha (ES)',
-       'Portal de consulta pública do Conselho Municipal de Educação de Montanha (ES): legislação, regimento, resoluções, pareceres, ofícios, pautas, atas e calendário de reuniões.',
+pagina('', 'inicio', 'Acervo independente — CME Montanha (ES)',
+'Acervo independente de consulta sobre o Conselho Municipal de Educação de Montanha (ES): legislação, regimento, resoluções, pareceres, ofícios, pautas, atas e calendário de reuniões.',
        None, f'''
 <section class="wrap hero" aria-labelledby="hero-t">
   <div>
     <p class="eyebrow">Conselho Municipal de Educação · Montanha (ES)</p>
     <h1 id="hero-t">Atos, reuniões e documentos públicos do CME Montanha</h1>
-    <p class="lead">Regimento, resoluções, pareceres, pautas, atas e calendário de reuniões do Conselho, em um só lugar.</p>
+<p class="lead">Iniciativa particular mantida por Douglas Bitencourt Vidal, sem representação institucional do CME ou da Prefeitura. Consulte as fontes oficiais para confirmar os documentos e informações.</p>
     <form class="hero-search" role="search" action="busca/index.html" method="get">
       <label class="sr-only" for="home-q">Buscar documentos e conteúdos</label>
       <input type="search" id="home-q" name="q" placeholder="Buscar por título, número ou assunto">
@@ -307,14 +307,14 @@ pagina('resolucoes-pareceres', 'resolucoes-pareceres', 'Resoluções e pareceres
 pagina('oficios', 'oficios', 'Ofícios',
        'Ofícios e encaminhamentos do Conselho Municipal de Educação de Montanha (ES), com PDF para download.',
        'Ofícios', cabeca_pagina('Documentos', 'Ofícios e encaminhamentos',
-                                'Correspondências oficiais do Conselho. A ficha de cada ofício indica quando a cópia não tem assinatura; dados pessoais de terceiros aparecem com tarja.') +
+'Cópias e referências de correspondências do Conselho. Confira em cada ficha o estado indicado e confirme dúvidas no órgão competente.') +
        f'<div class="wrap">{lista_docs("oficios")}</div>', ['documentos'])
 
 # ---------------------------------------------------------------- Reuniões
 pagina('reunioes', 'reunioes', 'Reuniões: pautas, atas e calendário',
        'Calendário de reuniões do Conselho Municipal de Educação de Montanha (ES), pautas, atas aprovadas e arquivo .ics para agenda.',
        'Reuniões', cabeca_pagina('Reuniões', 'Pautas, atas e calendário',
-                                 'Acompanhe as reuniões do Conselho. As atas são publicadas depois de aprovadas.') + f'''
+'Informações de reuniões para consulta; confirme datas e situação junto ao Conselho.') + f'''
 <div class="wrap" data-abas>
   <div class="tabs" role="tablist" aria-label="Seções de reuniões">
     <button type="button" role="tab" id="tab-pautas" aria-controls="painel-pautas" aria-selected="false" data-aba="pautas">Pautas e convocações</button>
@@ -327,7 +327,7 @@ pagina('reunioes', 'reunioes', 'Reuniões: pautas, atas e calendário',
   </section>
   <section class="tab-panel" role="tabpanel" id="painel-atas" aria-labelledby="tab-atas" tabindex="0">
     <h2 class="sr-only">Atas</h2>
-    <div class="notice" role="note"><p>As atas serão publicadas após aprovação pelo plenário.</p></div>
+<div class="notice" role="note"><p>A inclusão de atas neste acervo depende de conferência de sua aprovação e de sua possibilidade de divulgação.</p></div>
     {lista_docs("atas", "Nenhuma ata aprovada publicada ainda.", "at")}
   </section>
   <section class="tab-panel" role="tabpanel" id="painel-calendario" aria-labelledby="tab-calendario" tabindex="0">
@@ -347,7 +347,7 @@ pagina('reunioes', 'reunioes', 'Reuniões: pautas, atas e calendário',
 pagina('conselheiros', 'conselheiros', 'Conselheiros',
        'Composição do Conselho Municipal de Educação de Montanha (ES): conselheiros titulares e suplentes por segmento, conforme ato oficial.',
        'Conselheiros', cabeca_pagina('O Conselho', 'Conselheiros',
-                                     'Composição do Conselho por segmento, conforme o ato oficial de nomeação. Contatos pessoais não são publicados.') +
+'Composição conforme o ato de nomeação indicado; confirme a situação atual junto ao Conselho.') +
        '<div class="wrap"><div id="lista-conselheiros"><p class="tiny">Carregando…</p></div></div>', ['paginas'])
 
 # ---------------------------------------------------------------- Transparência
@@ -358,7 +358,7 @@ pagina('transparencia', 'transparencia', 'Transparência',
 <div class="wrap">
   <div id="transparencia-conteudo" class="prose"><p class="tiny">Carregando…</p></div>
   <section class="section" aria-labelledby="bol-t"><h2 id="bol-t">Boletins e relatórios</h2>
-    <p>Boletins semestrais de atividades e documento anual de atos, previstos no art. 21 da Lei nº 1.166/2024. Só aparecem aqui depois de elaborados e aprovados pelo Conselho.</p>
+<p>A Lei nº 1.166/2024 prevê boletim de atividades e documento anual de atos. Esta lista é uma seleção independente e pode estar incompleta; confirme com o Conselho.</p>
     {lista_docs("boletins", "Nenhum boletim publicado até o momento.", "bo")}</section>
   <section class="section" aria-labelledby="cons-t"><h2 id="cons-t">Atos do Conselho por ano</h2>
     <p class="tiny">Lista gerada automaticamente a partir do índice deste portal, agrupada por ano e tipo. Serve para consulta e não substitui o documento anual elaborado e aprovado pelo Conselho.</p>
@@ -388,7 +388,7 @@ pagina('contato', 'contato', 'Fale com o CME',
 <div class="grid cols-2" style="align-items:start">
   <section class="panel" aria-labelledby="canais-t">
     <h2 id="canais-t">1. Contato institucional</h2>
-    <p class="tiny">Para dúvidas, sugestões, correção de dado pessoal e assuntos do dia a dia do Conselho.</p>
+<p class="tiny">Canal do Conselho para assuntos de sua competência. Não é o canal de manutenção deste site independente.</p>
     <div id="contato-dados"><p class="tiny">Carregando…</p></div>
     <p class="tiny" id="contato-discussoes" hidden>Perguntas de interesse geral também podem ser feitas no <a href="../mural/index.html">mural público de discussões</a> — tudo o que for escrito lá fica público na internet.</p>
   </section>
@@ -418,12 +418,12 @@ pagina('contato', 'contato', 'Fale com o CME',
 <div class="grid cols-2 section" style="align-items:start">
   <section class="panel" aria-labelledby="lai-t">
     <h2 id="lai-t">2. Pedido formal de informação (LAI)</h2>
-    <p>Para um pedido com base na Lei de Acesso à Informação, com registro e prazo de resposta, use os canais oficiais do Município indicados abaixo. Um e-mail ao Conselho não substitui esse registro.</p>
+<p>Para um pedido com base na Lei de Acesso à Informação, consulte os canais oficiais do Município indicados abaixo. Verifique os requisitos e guarde o comprovante de recebimento; os efeitos de uma mensagem dependem das regras aplicáveis.</p>
     <div id="contato-lai-conteudo"><p class="tiny">Carregando…</p></div>
   </section>
   <section class="panel" aria-labelledby="prot-t">
     <h2 id="prot-t">3. Protocolo oficial</h2>
-    <p>Este site <strong>não recebe nem protocola documentos</strong>. Requerimentos que precisam de número de protocolo e data de recebimento (por exemplo, processos com prazo) devem ser apresentados pelos canais oficiais de protocolo do Município ou entregues à secretaria do Conselho.</p>
+<p>Este site <strong>não recebe nem protocola documentos</strong>. Requerimentos que precisam de protocolo devem ser apresentados pelos canais oficiais do Município ou conforme orientação do órgão competente.</p>
     <p class="tiny">Em caso de dúvida sobre onde protocolar, pergunte pelo contato institucional.</p>
   </section>
 </div>
@@ -431,12 +431,12 @@ pagina('contato', 'contato', 'Fale com o CME',
 
 # ---------------------------------------------------------------- Mural
 pagina('mural', 'mural', 'Mural de discussões',
-       'Mural público e moderado de discussões do CME Montanha, baseado nas Discussões do GitHub. Assuntos reservados não devem ser tratados ali.',
+'Discussões públicas externas vinculadas ao repositório independente no GitHub. Assuntos reservados não devem ser tratados ali.',
        'Mural', cabeca_pagina('Participação', 'Mural de discussões',
                               'Espaço público para perguntas e sugestões de interesse geral, hospedado nas Discussões do GitHub.') + '''
 <div class="wrap prose">
-  <div class="notice warn" role="note"><strong>O mural é público e moderado.</strong>
-    <p>Tudo o que for escrito no mural pode ser lido por qualquer pessoa na internet. Não publique dados pessoais (CPF, telefone, endereço, informações de saúde ou de estudantes) nem assuntos reservados — esses temas devem seguir pelos canais oficiais do Conselho. Mensagens ofensivas, com dados pessoais ou fora do tema podem ser ocultadas ou removidas pela moderação.</p>
+<div class="notice warn" role="note"><strong>As discussões do repositório são públicas.</strong>
+<p>Tudo o que for escrito pode ser lido por qualquer pessoa. Não publique dados pessoais ou assuntos reservados. A disponibilidade e a moderação dependem do GitHub e da administração do repositório.</p>
     <p>O mural não é canal de pedido formal de informação nem de protocolo, e mensagens enviadas a ele não são sigilosas. Para isso, veja a página <a href="../contato/index.html">Fale com o CME</a>.</p></div>
   <h2>Como participar</h2>
   <ol>
@@ -446,7 +446,7 @@ pagina('mural', 'mural', 'Mural de discussões',
   </ol>
   <p id="mural-link" hidden><a class="btn" href="../contato/index.html">Abrir as Discussões no GitHub</a></p>
   <h2>Mural incorporado</h2>
-  <div id="mural-giscus"><div class="empty-state"><p>O mural incorporado está desativado. Quando ativado pelo Conselho, as discussões aparecerão aqui; até lá, use o link acima ou a página <a href="../contato/index.html">Fale com o CME</a>.</p></div></div>
+<div id="mural-giscus"><div class="empty-state"><p>O mural incorporado está desativado. Se ativado pelo mantenedor, as discussões poderão aparecer aqui.</p></div></div>
   <p class="tiny">Nenhum conteúdo de terceiros é carregado nesta página enquanto o mural incorporado estiver desativado.</p>
 </div>''', ['paginas'])
 
@@ -498,19 +498,19 @@ pagina('privacidade', 'privacidade', 'Privacidade e proteção de dados',
     </ul>
   </section>
   <section class="panel"><h2>Hospedagem (GitHub Pages)</h2>
-    <p>O site é hospedado no GitHub Pages, serviço do GitHub. Como ocorre com qualquer servidor web, o GitHub pode tratar dados técnicos de acesso — por exemplo, o endereço IP, a data e hora e a página pedida — em registros de servidor, para entregar as páginas e manter a segurança do serviço. Esse tratamento é feito pelo GitHub, conforme a <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Declaração de Privacidade Geral do GitHub <span aria-hidden="true">↗</span><span class="sr-only">(abre em nova aba)</span></a>. O Conselho não tem acesso a esses registros.</p>
+    <p>O GitHub Pages pode tratar dados técnicos de acesso. Consulte a <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Declaração de Privacidade do GitHub</a>. As condições de acesso aos registros não foram verificadas nesta avaliação.</p>
   </section>
   <section class="panel"><h2>Links e serviços externos</h2>
-    <p>Links para outros sites (Diário Oficial, Portal da Transparência, Legislação Online, GitHub e outros) abrem páginas com políticas de privacidade próprias. O mural de discussões e, quando ativado pelo Conselho, o mural incorporado (giscus) são serviços do GitHub: o que for escrito ali é público e segue as regras daquela plataforma.</p>
+    <p>Links para outros sites (Diário Oficial, Portal da Transparência, Legislação Online, GitHub e outros) abrem páginas com políticas de privacidade próprias. O mural de discussões e, se ativado pelo mantenedor, o mural incorporado (giscus) são serviços do GitHub: o que for escrito ali é público e segue as regras daquela plataforma.</p>
   </section>
   <section class="panel"><h2>Documentos publicados</h2>
-    <p>Os documentos deste site são atos e registros públicos do Conselho, divulgados em respeito ao princípio da publicidade (Constituição Federal, art. 37) e à Lei de Acesso à Informação (Lei nº 12.527/2011). Antes da publicação, os documentos passam por triagem para não expor dados pessoais desnecessários, nos termos da Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018); dados pessoais de terceiros podem aparecer cobertos por tarja.</p>
+    <p>O acervo pode conter nomes e outros dados pessoais. A necessidade de divulgação deve ser avaliada caso a caso; tarjas e metadados não foram integralmente auditados.</p>
   </section>
   <section class="panel" id="pedido"><h2>Como pedir correção ou retirada de dado pessoal</h2>
     <ol>
-      <li>Escreva ao Conselho <span data-email-publico>pela página <a href="../contato/index.html">Fale com o CME</a></span>, com o assunto “Correção ou retirada de dado pessoal (LGPD)”.</li>
-      <li>Informe o documento (título e número) e o trecho em que o dado aparece. Não envie cópias de documentos pessoais.</li>
-      <li>O Conselho analisará o pedido; quando cabível, publicará versão com o dado protegido, preservando o ato original em seus arquivos.</li>
+<li>O mantenedor ainda não informou canal privado para pedidos relativos a dados pessoais deste acervo.</li>
+      <li>Não divulgue em discussões ou questões públicas dados pessoais, documentos, trechos ou links que possam identificar informação sensível.</li>
+      <li>Para assuntos sensíveis, procure os canais oficiais do Município. Ainda não há canal privado próprio do mantenedor indicado aqui; o histórico público pode conservar versões anteriores.</li>
     </ol>
   </section>
 </div>''', ['paginas'])
@@ -548,7 +548,7 @@ pagina('acessibilidade', 'acessibilidade', 'Acessibilidade',
 
 # ---------------------------------------------------------------- Busca
 pagina('busca', 'busca', 'Busca',
-       'Busca em todos os documentos e conteúdos publicados pelo Conselho Municipal de Educação de Montanha (ES).',
+       'Busca no acervo independente relacionado ao Conselho Municipal de Educação de Montanha (ES).',
        'Busca', cabeca_pagina('Este site', 'Buscar no site', 'Busque em documentos (título, número, assunto), reuniões (data, tipo), perguntas frequentes e glossário. A busca ignora acentos; números como 004/2026, 004-2026 ou 4/2026 são equivalentes.') + '''
 <div class="wrap">
   <form class="filters" role="search" action="index.html" method="get" style="grid-template-columns:1fr">
