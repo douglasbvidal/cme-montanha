@@ -246,7 +246,9 @@
   "horario": "16h30",
   "convocacao_id": "convocacao-2026-11-18-ordinaria",
   "documentos_relacionados": [
-   "parecer-004-2026-cme-mo"
+   "parecer-004-2026-cme-mo",
+   "oficio-010-2026-cme-mo",
+   "oficio-012-2026-cme-mo"
   ]
  },
  {
@@ -266,12 +268,18 @@
   "data": "2026-12-16",
   "tipo": "ordinária",
   "numero": null,
-  "local": null,
-  "status": "prevista",
-  "pauta_id": null,
+  "local": "Videoconferência",
+  "status": "realizada",
+  "pauta_id": "pauta-2026-12-16-ordinaria",
   "ata_id": null,
   "reservada": false,
-  "observacao_publica": "Data do calendário oficial (Res. 003/2026); convocação a confirmar.",
-  "id": "2026-12-16"
+  "observacao_publica": "Convocada para a Casa dos Conselhos e realizada por videoconferência. Ata em elaboração; os atos apreciados serão incluídos depois de assinados.",
+  "id": "2026-12-16",
+  "horario": "17h",
+  "modalidade": "remota",
+  "convocacao_id": "convocacao-2026-12-16-ordinaria",
+  "documentos_relacionados": [
+   "oficio-017-2026-cme-mo"
+  ]
  }
 ]

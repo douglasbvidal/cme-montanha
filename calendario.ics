@@ -7,7 +7,7 @@ X-WR-CALNAME:CME Montanha — Reuniões
 X-WR-TIMEZONE:America/Sao_Paulo
 BEGIN:VEVENT
 UID:reuniao-2025-04-11@cme-montanha
-DTSTAMP:20261119T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20250411
 DTEND;VALUE=DATE:20250412
 SUMMARY:CME Montanha — 1ª reunião extraordinária
@@ -21,7 +21,7 @@ URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
 END:VEVENT
 BEGIN:VEVENT
 UID:reuniao-2025-04-14@cme-montanha
-DTSTAMP:20261119T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20250414
 DTEND;VALUE=DATE:20250415
 SUMMARY:CME Montanha — Posse
@@ -35,7 +35,7 @@ URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
 END:VEVENT
 BEGIN:VEVENT
 UID:reuniao-2025-04-23@cme-montanha
-DTSTAMP:20261119T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20250423
 DTEND;VALUE=DATE:20250424
 SUMMARY:CME Montanha — 2ª reunião extraordinária
@@ -49,7 +49,7 @@ URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
 END:VEVENT
 BEGIN:VEVENT
 UID:reuniao-2025-06-26@cme-montanha
-DTSTAMP:20261119T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART:20250626T120000Z
 SUMMARY:CME Montanha — 2ª reunião ordinária
 STATUS:CONFIRMED
@@ -63,7 +63,7 @@ URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
 END:VEVENT
 BEGIN:VEVENT
 UID:reuniao-2025-09-17@cme-montanha
-DTSTAMP:20261119T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART:20250917T210000Z
 SUMMARY:CME Montanha — 3ª reunião ordinária
 STATUS:CONFIRMED
@@ -77,7 +77,7 @@ URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
 END:VEVENT
 BEGIN:VEVENT
 UID:reuniao-2025-10-23@cme-montanha
-DTSTAMP:20261119T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART:20251023T120000Z
 SUMMARY:CME Montanha — reunião ordinária (sem quórum)
 STATUS:CONFIRMED
@@ -89,7 +89,7 @@ URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
 END:VEVENT
 BEGIN:VEVENT
 UID:reuniao-2026-02-19@cme-montanha
-DTSTAMP:20261119T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20260219
 DTEND;VALUE=DATE:20260220
 SUMMARY:CME Montanha — Sessão plenária
@@ -103,7 +103,7 @@ URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
 END:VEVENT
 BEGIN:VEVENT
 UID:reuniao-2026-04-28@cme-montanha
-DTSTAMP:20261119T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART:20260428T193000Z
 SUMMARY:CME Montanha — 5ª reunião ordinária
 STATUS:CONFIRMED
@@ -119,7 +119,7 @@ URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
 END:VEVENT
 BEGIN:VEVENT
 UID:reuniao-2026-05-21@cme-montanha
-DTSTAMP:20261119T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART:20260521T190000Z
 SUMMARY:CME Montanha — 6ª reunião ordinária
 STATUS:CONFIRMED
@@ -132,7 +132,7 @@ URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
 END:VEVENT
 BEGIN:VEVENT
 UID:reuniao-2026-05-27@cme-montanha
-DTSTAMP:20261119T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART:20260527T190000Z
 SUMMARY:CME Montanha — reunião extraordinária
 STATUS:CONFIRMED
@@ -146,7 +146,7 @@ URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
 END:VEVENT
 BEGIN:VEVENT
 UID:reuniao-2026-06-17@cme-montanha
-DTSTAMP:20261119T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART:20260617T190000Z
 SUMMARY:CME Montanha — 7ª reunião ordinária
 STATUS:CONFIRMED
@@ -158,7 +158,7 @@ URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
 END:VEVENT
 BEGIN:VEVENT
 UID:reuniao-2026-07-30@cme-montanha
-DTSTAMP:20261119T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20260730
 DTEND;VALUE=DATE:20260731
 SUMMARY:CME Montanha — reunião ordinária (cancelada)
@@ -171,7 +171,7 @@ URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
 END:VEVENT
 BEGIN:VEVENT
 UID:reuniao-2026-09-09@cme-montanha
-DTSTAMP:20261119T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART:20260909T203000Z
 SUMMARY:CME Montanha — reunião extraordinária
 STATUS:CONFIRMED
@@ -183,7 +183,7 @@ URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
 END:VEVENT
 BEGIN:VEVENT
 UID:reuniao-2026-11-18-extraordinaria@cme-montanha
-DTSTAMP:20261119T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:CME Montanha — reunião extraordinária (sessão reservada)
@@ -193,7 +193,7 @@ URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
 END:VEVENT
 BEGIN:VEVENT
 UID:reuniao-2026-11-18-ordinaria@cme-montanha
-DTSTAMP:20261119T000000Z
+DTSTAMP:20261217T000000Z
 DTSTART:20261118T193000Z
 SUMMARY:CME Montanha — reunião ordinária
 STATUS:CONFIRMED
@@ -206,14 +206,16 @@ URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
 END:VEVENT
 BEGIN:VEVENT
 UID:reuniao-2026-12-16@cme-montanha
-DTSTAMP:20261119T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+DTSTAMP:20261217T000000Z
+DTSTART:20261216T200000Z
 SUMMARY:CME Montanha — reunião ordinária
-STATUS:TENTATIVE
-DESCRIPTION:Data do calendário oficial (Res. 003/2026)\; convocação a c
- onfirmar.\nDetalhes\, pauta e ata: https://douglasbvidal.github.io/cme-mo
- ntanha/reunioes/index.html#reuniao-2026-12-16
+STATUS:CONFIRMED
+LOCATION:Videoconferência\, Montanha/ES
+DESCRIPTION:Convocada para a Casa dos Conselhos e realizada por videoconfe
+ rência. Ata em elaboração\; os atos apreciados serão incluídos depoi
+ s de assinados.\nModalidade: remota (videoconferência).\nDetalhes\, paut
+ a e ata: https://douglasbvidal.github.io/cme-montanha/reunioes/index.html
+ #reuniao-2026-12-16
 URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
  ao-2026-12-16
 END:VEVENT
