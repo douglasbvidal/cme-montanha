@@ -273,13 +273,195 @@
   "pauta_id": "pauta-2026-12-16-ordinaria",
   "ata_id": null,
   "reservada": false,
-  "observacao_publica": "Convocada para a Casa dos Conselhos e realizada por videoconferência. Ata em elaboração; os atos apreciados serão incluídos depois de assinados.",
+  "observacao_publica": "Convocada para a Casa dos Conselhos e realizada por videoconferência. Aprovou a Resolução nº 005/2026 (calendário de 2027), o Parecer nº 006/2026 (Política Municipal de Alfabetização), o Boletim de Atividades e o Documento anual dos atos de 2026, conforme os próprios atos. Ata em elaboração.",
   "id": "2026-12-16",
   "horario": "17h",
   "modalidade": "remota",
   "convocacao_id": "convocacao-2026-12-16-ordinaria",
   "documentos_relacionados": [
-   "oficio-017-2026-cme-mo"
+   "oficio-017-2026-cme-mo",
+   "oficio-019-2026-cme-mo",
+   "oficio-020-2026-cme-mo",
+   "parecer-006-2026-cme-mo",
+   "resolucao-005-2026-cme-mo",
+   "boletim-atividades-2026-cme-mo",
+   "documento-anual-atos-2026-cme-mo"
+  ]
+ },
+ {
+  "data": "2027-02-17",
+  "tipo": "ordinária",
+  "numero": null,
+  "local": "Casa dos Conselhos",
+  "status": "prevista",
+  "pauta_id": null,
+  "ata_id": null,
+  "reservada": false,
+  "observacao_publica": "Data prevista no calendário de 2027 (Resolução CME-MO/ES nº 005/2026); depende de convocação, que pode indicar outro local ou formato.",
+  "id": "2027-02-17",
+  "horario": "17h",
+  "documentos_relacionados": [
+   "resolucao-005-2026-cme-mo"
+  ]
+ },
+ {
+  "data": "2027-03-17",
+  "tipo": "ordinária",
+  "numero": null,
+  "local": "Casa dos Conselhos",
+  "status": "prevista",
+  "pauta_id": null,
+  "ata_id": null,
+  "reservada": false,
+  "observacao_publica": "Data prevista no calendário de 2027 (Resolução CME-MO/ES nº 005/2026); depende de convocação, que pode indicar outro local ou formato.",
+  "id": "2027-03-17",
+  "horario": "17h",
+  "documentos_relacionados": [
+   "resolucao-005-2026-cme-mo"
+  ]
+ },
+ {
+  "data": "2027-04-22",
+  "tipo": "ordinária",
+  "numero": null,
+  "local": "Casa dos Conselhos",
+  "status": "prevista",
+  "pauta_id": null,
+  "ata_id": null,
+  "reservada": false,
+  "observacao_publica": "Data prevista no calendário de 2027 (Resolução CME-MO/ES nº 005/2026); depende de convocação, que pode indicar outro local ou formato. Quinta-feira: 21/04 é feriado.",
+  "id": "2027-04-22",
+  "horario": "17h",
+  "documentos_relacionados": [
+   "resolucao-005-2026-cme-mo"
+  ]
+ },
+ {
+  "data": "2027-05-19",
+  "tipo": "ordinária",
+  "numero": null,
+  "local": "Casa dos Conselhos",
+  "status": "prevista",
+  "pauta_id": null,
+  "ata_id": null,
+  "reservada": false,
+  "observacao_publica": "Data prevista no calendário de 2027 (Resolução CME-MO/ES nº 005/2026); depende de convocação, que pode indicar outro local ou formato.",
+  "id": "2027-05-19",
+  "horario": "17h",
+  "documentos_relacionados": [
+   "resolucao-005-2026-cme-mo"
+  ]
+ },
+ {
+  "data": "2027-06-16",
+  "tipo": "ordinária",
+  "numero": null,
+  "local": "Casa dos Conselhos",
+  "status": "prevista",
+  "pauta_id": null,
+  "ata_id": null,
+  "reservada": false,
+  "observacao_publica": "Data prevista no calendário de 2027 (Resolução CME-MO/ES nº 005/2026); depende de convocação, que pode indicar outro local ou formato.",
+  "id": "2027-06-16",
+  "horario": "17h",
+  "documentos_relacionados": [
+   "resolucao-005-2026-cme-mo"
+  ]
+ },
+ {
+  "data": "2027-07-21",
+  "tipo": "ordinária",
+  "numero": null,
+  "local": "Casa dos Conselhos",
+  "status": "prevista",
+  "pauta_id": null,
+  "ata_id": null,
+  "reservada": false,
+  "observacao_publica": "Data prevista no calendário de 2027 (Resolução CME-MO/ES nº 005/2026); depende de convocação, que pode indicar outro local ou formato.",
+  "id": "2027-07-21",
+  "horario": "17h",
+  "documentos_relacionados": [
+   "resolucao-005-2026-cme-mo"
+  ]
+ },
+ {
+  "data": "2027-08-18",
+  "tipo": "ordinária",
+  "numero": null,
+  "local": "Casa dos Conselhos",
+  "status": "prevista",
+  "pauta_id": null,
+  "ata_id": null,
+  "reservada": false,
+  "observacao_publica": "Data prevista no calendário de 2027 (Resolução CME-MO/ES nº 005/2026); depende de convocação, que pode indicar outro local ou formato.",
+  "id": "2027-08-18",
+  "horario": "17h",
+  "documentos_relacionados": [
+   "resolucao-005-2026-cme-mo"
+  ]
+ },
+ {
+  "data": "2027-09-15",
+  "tipo": "ordinária",
+  "numero": null,
+  "local": "Casa dos Conselhos",
+  "status": "prevista",
+  "pauta_id": null,
+  "ata_id": null,
+  "reservada": false,
+  "observacao_publica": "Data prevista no calendário de 2027 (Resolução CME-MO/ES nº 005/2026); depende de convocação, que pode indicar outro local ou formato.",
+  "id": "2027-09-15",
+  "horario": "17h",
+  "documentos_relacionados": [
+   "resolucao-005-2026-cme-mo"
+  ]
+ },
+ {
+  "data": "2027-10-20",
+  "tipo": "ordinária",
+  "numero": null,
+  "local": "Casa dos Conselhos",
+  "status": "prevista",
+  "pauta_id": null,
+  "ata_id": null,
+  "reservada": false,
+  "observacao_publica": "Data prevista no calendário de 2027 (Resolução CME-MO/ES nº 005/2026); depende de convocação, que pode indicar outro local ou formato.",
+  "id": "2027-10-20",
+  "horario": "17h",
+  "documentos_relacionados": [
+   "resolucao-005-2026-cme-mo"
+  ]
+ },
+ {
+  "data": "2027-11-17",
+  "tipo": "ordinária",
+  "numero": null,
+  "local": "Casa dos Conselhos",
+  "status": "prevista",
+  "pauta_id": null,
+  "ata_id": null,
+  "reservada": false,
+  "observacao_publica": "Data prevista no calendário de 2027 (Resolução CME-MO/ES nº 005/2026); depende de convocação, que pode indicar outro local ou formato.",
+  "id": "2027-11-17",
+  "horario": "17h",
+  "documentos_relacionados": [
+   "resolucao-005-2026-cme-mo"
+  ]
+ },
+ {
+  "data": "2027-12-08",
+  "tipo": "ordinária",
+  "numero": null,
+  "local": "Casa dos Conselhos",
+  "status": "prevista",
+  "pauta_id": null,
+  "ata_id": null,
+  "reservada": false,
+  "observacao_publica": "Data prevista no calendário de 2027 (Resolução CME-MO/ES nº 005/2026); depende de convocação, que pode indicar outro local ou formato. Antecipada para a 2ª quarta-feira.",
+  "id": "2027-12-08",
+  "horario": "17h",
+  "documentos_relacionados": [
+   "resolucao-005-2026-cme-mo"
   ]
  }
 ]

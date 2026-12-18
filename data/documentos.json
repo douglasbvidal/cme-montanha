@@ -657,6 +657,58 @@
   "estado_publicacao": "publicado_neste_portal"
  },
  {
+  "id": "oficio-019-2026-cme-mo",
+  "categoria": "oficios",
+  "titulo": "Ofício nº 19/2026 — CME/Montanha-ES",
+  "numero": "19/2026",
+  "ano": 2026,
+  "data": "2026-12-17",
+  "emissor": "Conselho Municipal de Educação de Montanha/ES (CME-MO)",
+  "assunto": "Encaminha à SEMECT as deliberações da reunião ordinária de 16/12/2026: Parecer CME-MO/ES nº 006/2026, indicação de alteração da Lei Municipal nº 1.166/2024 para a participação de estudantes menores de idade com voz e sem voto, reiteração do pedido de homologação de pareceres e calendário de 2027.",
+  "arquivo": "docs/oficios/oficio-019-2026-cme-mo.pdf",
+  "tamanho_kb": 255.3,
+  "paginas": 2,
+  "status": "enviado",
+  "fonte_original": "Acervo documental do CME-MO — ofícios",
+  "sha256": "4270f77af759b62cfb6c1b7fcdcc8d5d77be265aaf5f41f7a1745483e81a6fc8",
+  "observacao": "Cópia assinada (assinatura em imagem). Enviado por e-mail institucional em 17/12/2026 (SEMECT).",
+  "data_indexacao": "2026-12-17",
+  "estado_documental": "original_assinado",
+  "estado_publicacao": "publicado_neste_portal",
+  "documento_relacionado": [
+   "parecer-006-2026-cme-mo",
+   "resolucao-005-2026-cme-mo",
+   "oficio-015-2026-cme-mo"
+  ],
+  "reuniao_id": "2026-12-16"
+ },
+ {
+  "id": "oficio-020-2026-cme-mo",
+  "categoria": "oficios",
+  "titulo": "Ofício nº 20/2026 — CME/Montanha-ES",
+  "numero": "20/2026",
+  "ano": 2026,
+  "data": "2026-12-17",
+  "emissor": "Conselho Municipal de Educação de Montanha/ES (CME-MO)",
+  "assunto": "Encaminha à Comissão de Educação da Câmara Municipal o Boletim de Atividades e o Documento anual dos atos de 2026 e o calendário de reuniões de 2027, e acusa o recebimento do Ofício CESAS nº 02/2026.",
+  "arquivo": "docs/oficios/oficio-020-2026-cme-mo.pdf",
+  "tamanho_kb": 251.9,
+  "paginas": 1,
+  "status": "enviado",
+  "fonte_original": "Acervo documental do CME-MO — ofícios",
+  "sha256": "e7be386fbb0bf01762a105a34a3a9d35ac8452c54390eaca21696335a7b39a2f",
+  "observacao": "Cópia assinada (assinatura em imagem). Enviado por e-mail institucional em 17/12/2026 (Comissão de Educação da Câmara Municipal, com cópia ao e-mail geral da Câmara).",
+  "data_indexacao": "2026-12-17",
+  "estado_documental": "original_assinado",
+  "estado_publicacao": "publicado_neste_portal",
+  "documento_relacionado": [
+   "boletim-atividades-2026-cme-mo",
+   "documento-anual-atos-2026-cme-mo",
+   "resolucao-005-2026-cme-mo"
+  ],
+  "reuniao_id": "2026-12-16"
+ },
+ {
   "id": "portaria-semect-26-2026",
   "categoria": "outros",
   "titulo": "Portaria SEMECT nº 26/2026 — implantação do Currículo de Computação",
@@ -877,6 +929,32 @@
   ],
   "pendencia_verificacao": "Apreciado pelo Plenário em 18/11/2026; o resultado consta apenas da minuta de ata, ainda não aprovada nem assinada.",
   "data_indexacao": "2026-11-18"
+ },
+ {
+  "id": "parecer-006-2026-cme-mo",
+  "categoria": "pareceres",
+  "titulo": "Parecer CME-MO/ES nº 006/2026",
+  "numero": "006/2026",
+  "ano": 2026,
+  "data": "2026-12-16",
+  "emissor": "Conselho Municipal de Educação de Montanha/ES (CME-MO)",
+  "assunto": "Aprecia a minuta do Projeto de Lei que institui a Política Municipal de Alfabetização, encaminhada pelo Ofício SEMECT nº 164/2026; voto favorável, com contribuições no Anexo Único.",
+  "arquivo": "docs/pareceres/parecer-006-2026-cme-mo.pdf",
+  "tamanho_kb": 355.3,
+  "paginas": 7,
+  "status": "enviado",
+  "fonte_original": "Acervo documental do CME-MO — pareceres",
+  "sha256": "9a66b236ebe84cd752843719e344b798e194584778a3e30d559386ca7fe37a30",
+  "observacao": "Cópia assinada (assinatura em imagem). Aprovado por unanimidade pelo Plenário na reunião ordinária de 16/12/2026, conforme o próprio ato; a ata dessa reunião ainda está em elaboração. Enviado à SEMECT por e-mail institucional em 17/12/2026, com o Ofício nº 19/2026.",
+  "data_indexacao": "2026-12-17",
+  "estado_documental": "original_assinado",
+  "estado_publicacao": "publicado_neste_portal",
+  "estado_deliberativo": "aprovado_plenario",
+  "reuniao_id": "2026-12-16",
+  "documento_relacionado": [
+   "oficio-017-2026-cme-mo",
+   "oficio-019-2026-cme-mo"
+  ]
  },
  {
   "id": "pauta-2025-06-26-reproducao",
@@ -1337,5 +1415,81 @@
   ],
   "data_indexacao": "2026-11-19",
   "observacao": "Integra o arquivo único dos atos de 28/04/2026 (p. 3). Aprovado pelo Plenário em 28/04/2026, conforme o próprio ato."
+ },
+ {
+  "id": "resolucao-005-2026-cme-mo",
+  "categoria": "resolucoes",
+  "titulo": "Resolução CME-MO/ES nº 005/2026",
+  "numero": "005/2026",
+  "ano": 2026,
+  "data": "2026-12-16",
+  "emissor": "Conselho Municipal de Educação de Montanha/ES (CME-MO)",
+  "assunto": "Aprova o Calendário de Reuniões Ordinárias do CME-MO para 2027.",
+  "arquivo": "docs/resolucoes/resolucao-005-2026-cme-mo.pdf",
+  "tamanho_kb": 278.6,
+  "paginas": 2,
+  "status": "assinado",
+  "fonte_original": "Acervo documental do CME-MO — atos do Plenário",
+  "sha256": "283dc671a1932cb2ba4e0134b2284520a86cb6d041ccccf402fdca3ad03c77e5",
+  "observacao": "Cópia assinada (assinatura em imagem). Aprovado por unanimidade pelo Plenário na reunião ordinária de 16/12/2026, conforme o próprio ato; a ata dessa reunião ainda está em elaboração. Enviada à SEMECT e à Comissão de Educação da Câmara Municipal em 17/12/2026.",
+  "data_indexacao": "2026-12-17",
+  "estado_documental": "original_assinado",
+  "estado_publicacao": "publicado_neste_portal",
+  "estado_deliberativo": "aprovado_plenario",
+  "reuniao_id": "2026-12-16",
+  "documento_relacionado": [
+   "oficio-019-2026-cme-mo",
+   "oficio-020-2026-cme-mo"
+  ]
+ },
+ {
+  "id": "boletim-atividades-2026-cme-mo",
+  "categoria": "boletins",
+  "titulo": "Boletim de Atividades do CME-MO — 2026",
+  "numero": null,
+  "ano": 2026,
+  "data": "2026-12-17",
+  "emissor": "Conselho Municipal de Educação de Montanha/ES (CME-MO)",
+  "assunto": "Boletim de atividades do exercício de 2026: composição, reuniões, deliberações, ofícios expedidos e atas (Lei Municipal nº 1.166/2024, art. 21).",
+  "arquivo": "docs/boletins/boletim-atividades-2026-cme-mo.pdf",
+  "tamanho_kb": 347.2,
+  "paginas": 4,
+  "status": "enviado",
+  "fonte_original": "Acervo documental do CME-MO — boletins e relatórios",
+  "sha256": "273e3a2fa6054de463a1601171963835e362a0607cefb4cce668a0e757cdadd5",
+  "observacao": "Cópia assinada (assinatura em imagem). Aprovado por unanimidade pelo Plenário na reunião ordinária de 16/12/2026, conforme o próprio ato; a ata dessa reunião ainda está em elaboração. Enviado à Comissão de Educação da Câmara Municipal em 17/12/2026, com o Ofício nº 20/2026.",
+  "data_indexacao": "2026-12-17",
+  "estado_documental": "original_assinado",
+  "estado_publicacao": "publicado_neste_portal",
+  "estado_deliberativo": "aprovado_plenario",
+  "reuniao_id": "2026-12-16",
+  "documento_relacionado": [
+   "oficio-020-2026-cme-mo"
+  ]
+ },
+ {
+  "id": "documento-anual-atos-2026-cme-mo",
+  "categoria": "boletins",
+  "titulo": "Documento anual dos atos do CME-MO — 2026",
+  "numero": null,
+  "ano": 2026,
+  "data": "2026-12-17",
+  "emissor": "Conselho Municipal de Educação de Montanha/ES (CME-MO)",
+  "assunto": "Relação anual dos atos do Conselho em 2026: resoluções, pareceres, indicações e deliberações, com a situação de cada um (Lei Municipal nº 1.166/2024, art. 21).",
+  "arquivo": "docs/boletins/documento-anual-atos-2026-cme-mo.pdf",
+  "tamanho_kb": 353.5,
+  "paginas": 4,
+  "status": "enviado",
+  "fonte_original": "Acervo documental do CME-MO — boletins e relatórios",
+  "sha256": "50385c85feb782520e1ab200a8b0ce408d37aae4dbd6c49a6d33c422b2ec6825",
+  "observacao": "Cópia assinada (assinatura em imagem). Aprovado por unanimidade pelo Plenário na reunião ordinária de 16/12/2026, conforme o próprio ato; a ata dessa reunião ainda está em elaboração. Enviado à Comissão de Educação da Câmara Municipal em 17/12/2026, com o Ofício nº 20/2026.",
+  "data_indexacao": "2026-12-17",
+  "estado_documental": "original_assinado",
+  "estado_publicacao": "publicado_neste_portal",
+  "estado_deliberativo": "aprovado_plenario",
+  "reuniao_id": "2026-12-16",
+  "documento_relacionado": [
+   "oficio-020-2026-cme-mo"
+  ]
  }
 ]

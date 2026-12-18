@@ -212,11 +212,169 @@ SUMMARY:CME Montanha — reunião ordinária
 STATUS:CONFIRMED
 LOCATION:Videoconferência\, Montanha/ES
 DESCRIPTION:Convocada para a Casa dos Conselhos e realizada por videoconfe
- rência. Ata em elaboração\; os atos apreciados serão incluídos depoi
- s de assinados.\nModalidade: remota (videoconferência).\nDetalhes\, paut
- a e ata: https://douglasbvidal.github.io/cme-montanha/reunioes/index.html
- #reuniao-2026-12-16
+ rência. Aprovou a Resolução nº 005/2026 (calendário de 2027)\, o Par
+ ecer nº 006/2026 (Política Municipal de Alfabetização)\, o Boletim de
+  Atividades e o Documento anual dos atos de 2026\, conforme os próprios 
+ atos. Ata em elaboração.\nModalidade: remota (videoconferência).\nDeta
+ lhes\, pauta e ata: https://douglasbvidal.github.io/cme-montanha/reunioes
+ /index.html#reuniao-2026-12-16
 URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
  ao-2026-12-16
+END:VEVENT
+BEGIN:VEVENT
+UID:reuniao-2027-02-17@cme-montanha
+DTSTAMP:20261217T000000Z
+DTSTART:20270217T200000Z
+SUMMARY:CME Montanha — reunião ordinária
+STATUS:TENTATIVE
+LOCATION:Casa dos Conselhos\, Montanha/ES
+DESCRIPTION:Data prevista no calendário de 2027 (Resolução CME-MO/ES n
+ º 005/2026)\; depende de convocação\, que pode indicar outro local ou 
+ formato.\nDetalhes\, pauta e ata: https://douglasbvidal.github.io/cme-mon
+ tanha/reunioes/index.html#reuniao-2027-02-17
+URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
+ ao-2027-02-17
+END:VEVENT
+BEGIN:VEVENT
+UID:reuniao-2027-03-17@cme-montanha
+DTSTAMP:20261217T000000Z
+DTSTART:20270317T200000Z
+SUMMARY:CME Montanha — reunião ordinária
+STATUS:TENTATIVE
+LOCATION:Casa dos Conselhos\, Montanha/ES
+DESCRIPTION:Data prevista no calendário de 2027 (Resolução CME-MO/ES n
+ º 005/2026)\; depende de convocação\, que pode indicar outro local ou 
+ formato.\nDetalhes\, pauta e ata: https://douglasbvidal.github.io/cme-mon
+ tanha/reunioes/index.html#reuniao-2027-03-17
+URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
+ ao-2027-03-17
+END:VEVENT
+BEGIN:VEVENT
+UID:reuniao-2027-04-22@cme-montanha
+DTSTAMP:20261217T000000Z
+DTSTART:20270422T200000Z
+SUMMARY:CME Montanha — reunião ordinária
+STATUS:TENTATIVE
+LOCATION:Casa dos Conselhos\, Montanha/ES
+DESCRIPTION:Data prevista no calendário de 2027 (Resolução CME-MO/ES n
+ º 005/2026)\; depende de convocação\, que pode indicar outro local ou 
+ formato. Quinta-feira: 21/04 é feriado.\nDetalhes\, pauta e ata: https:/
+ /douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuniao-2027-04
+ -22
+URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
+ ao-2027-04-22
+END:VEVENT
+BEGIN:VEVENT
+UID:reuniao-2027-05-19@cme-montanha
+DTSTAMP:20261217T000000Z
+DTSTART:20270519T200000Z
+SUMMARY:CME Montanha — reunião ordinária
+STATUS:TENTATIVE
+LOCATION:Casa dos Conselhos\, Montanha/ES
+DESCRIPTION:Data prevista no calendário de 2027 (Resolução CME-MO/ES n
+ º 005/2026)\; depende de convocação\, que pode indicar outro local ou 
+ formato.\nDetalhes\, pauta e ata: https://douglasbvidal.github.io/cme-mon
+ tanha/reunioes/index.html#reuniao-2027-05-19
+URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
+ ao-2027-05-19
+END:VEVENT
+BEGIN:VEVENT
+UID:reuniao-2027-06-16@cme-montanha
+DTSTAMP:20261217T000000Z
+DTSTART:20270616T200000Z
+SUMMARY:CME Montanha — reunião ordinária
+STATUS:TENTATIVE
+LOCATION:Casa dos Conselhos\, Montanha/ES
+DESCRIPTION:Data prevista no calendário de 2027 (Resolução CME-MO/ES n
+ º 005/2026)\; depende de convocação\, que pode indicar outro local ou 
+ formato.\nDetalhes\, pauta e ata: https://douglasbvidal.github.io/cme-mon
+ tanha/reunioes/index.html#reuniao-2027-06-16
+URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
+ ao-2027-06-16
+END:VEVENT
+BEGIN:VEVENT
+UID:reuniao-2027-07-21@cme-montanha
+DTSTAMP:20261217T000000Z
+DTSTART:20270721T200000Z
+SUMMARY:CME Montanha — reunião ordinária
+STATUS:TENTATIVE
+LOCATION:Casa dos Conselhos\, Montanha/ES
+DESCRIPTION:Data prevista no calendário de 2027 (Resolução CME-MO/ES n
+ º 005/2026)\; depende de convocação\, que pode indicar outro local ou 
+ formato.\nDetalhes\, pauta e ata: https://douglasbvidal.github.io/cme-mon
+ tanha/reunioes/index.html#reuniao-2027-07-21
+URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
+ ao-2027-07-21
+END:VEVENT
+BEGIN:VEVENT
+UID:reuniao-2027-08-18@cme-montanha
+DTSTAMP:20261217T000000Z
+DTSTART:20270818T200000Z
+SUMMARY:CME Montanha — reunião ordinária
+STATUS:TENTATIVE
+LOCATION:Casa dos Conselhos\, Montanha/ES
+DESCRIPTION:Data prevista no calendário de 2027 (Resolução CME-MO/ES n
+ º 005/2026)\; depende de convocação\, que pode indicar outro local ou 
+ formato.\nDetalhes\, pauta e ata: https://douglasbvidal.github.io/cme-mon
+ tanha/reunioes/index.html#reuniao-2027-08-18
+URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
+ ao-2027-08-18
+END:VEVENT
+BEGIN:VEVENT
+UID:reuniao-2027-09-15@cme-montanha
+DTSTAMP:20261217T000000Z
+DTSTART:20270915T200000Z
+SUMMARY:CME Montanha — reunião ordinária
+STATUS:TENTATIVE
+LOCATION:Casa dos Conselhos\, Montanha/ES
+DESCRIPTION:Data prevista no calendário de 2027 (Resolução CME-MO/ES n
+ º 005/2026)\; depende de convocação\, que pode indicar outro local ou 
+ formato.\nDetalhes\, pauta e ata: https://douglasbvidal.github.io/cme-mon
+ tanha/reunioes/index.html#reuniao-2027-09-15
+URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
+ ao-2027-09-15
+END:VEVENT
+BEGIN:VEVENT
+UID:reuniao-2027-10-20@cme-montanha
+DTSTAMP:20261217T000000Z
+DTSTART:20271020T200000Z
+SUMMARY:CME Montanha — reunião ordinária
+STATUS:TENTATIVE
+LOCATION:Casa dos Conselhos\, Montanha/ES
+DESCRIPTION:Data prevista no calendário de 2027 (Resolução CME-MO/ES n
+ º 005/2026)\; depende de convocação\, que pode indicar outro local ou 
+ formato.\nDetalhes\, pauta e ata: https://douglasbvidal.github.io/cme-mon
+ tanha/reunioes/index.html#reuniao-2027-10-20
+URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
+ ao-2027-10-20
+END:VEVENT
+BEGIN:VEVENT
+UID:reuniao-2027-11-17@cme-montanha
+DTSTAMP:20261217T000000Z
+DTSTART:20271117T200000Z
+SUMMARY:CME Montanha — reunião ordinária
+STATUS:TENTATIVE
+LOCATION:Casa dos Conselhos\, Montanha/ES
+DESCRIPTION:Data prevista no calendário de 2027 (Resolução CME-MO/ES n
+ º 005/2026)\; depende de convocação\, que pode indicar outro local ou 
+ formato.\nDetalhes\, pauta e ata: https://douglasbvidal.github.io/cme-mon
+ tanha/reunioes/index.html#reuniao-2027-11-17
+URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
+ ao-2027-11-17
+END:VEVENT
+BEGIN:VEVENT
+UID:reuniao-2027-12-08@cme-montanha
+DTSTAMP:20261217T000000Z
+DTSTART:20271208T200000Z
+SUMMARY:CME Montanha — reunião ordinária
+STATUS:TENTATIVE
+LOCATION:Casa dos Conselhos\, Montanha/ES
+DESCRIPTION:Data prevista no calendário de 2027 (Resolução CME-MO/ES n
+ º 005/2026)\; depende de convocação\, que pode indicar outro local ou 
+ formato. Antecipada para a 2ª quarta-feira.\nDetalhes\, pauta e ata: htt
+ ps://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuniao-202
+ 7-12-08
+URL:https://douglasbvidal.github.io/cme-montanha/reunioes/index.html#reuni
+ ao-2027-12-08
 END:VEVENT
 END:VCALENDAR
